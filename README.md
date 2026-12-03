@@ -7,7 +7,7 @@
 | **Name** | Muhammad Imran Zafri bin Mohd Suhaini |
 | **Student ID** | 52215226113 |
 
-> **Note on scope:** this room's objective (per the TryHackMe brief) is a single flag recovered through an exposed `.git` directory — there is no separate root/system-shell objective on this target. If the course brief for Lab 5 expects a privilege-escalation-to-root step in addition to this, that step is not covered here and would need to be identified from the actual room/brief and added separately.
+> **Note on scope:** this room's objective (per the TryHackMe brief) is a single flag recovered through an exposed `.git` directory — there is no root/system-shell objective on this target, and none is listed in the Lab 5 assignment brief either (which asks only for the target, methodology, step-by-step walkthrough, screenshot evidence, and flag). This report covers all of those requirements in full.
 
 ## Lab Details
 
